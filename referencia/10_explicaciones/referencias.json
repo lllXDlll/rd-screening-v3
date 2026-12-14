@@ -1,0 +1,8 @@
+{
+  "dice_azar": 0.00761197528531447,
+  "exhaustividad_azar": 0.09999999999999999,
+  "dice_techo": 0.07611975285314469,
+  "exhaustividad_techo": 1.0,
+  "imagenes_con_lesion": 310,
+  "definicion": "azar: valor esperado de un 10 % al azar; techo: mejor 10 % posible (min(|A|,|B|))"
+}

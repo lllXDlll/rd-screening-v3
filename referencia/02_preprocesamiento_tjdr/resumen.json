@@ -1,0 +1,40 @@
+{
+  "equipo": "PC Windows 11",
+  "fecha": "2026-11-30T02:17:47",
+  "pares": 349,
+  "por_division": {
+    "train": 236,
+    "test": 113
+  },
+  "sin_lesiones": 39,
+  "con_lesiones": 310,
+  "ampliadas": 0,
+  "sin_retina_detectada": 0,
+  "pixeles_lesion_fuera_del_recorte": 0,
+  "conservacion_por_lesion": [
+    {
+      "lesion": 1,
+      "imagenes_con_lesion": 201,
+      "area_conservada_%": 100.0,
+      "imagenes_donde_desaparece": 2
+    },
+    {
+      "lesion": 2,
+      "imagenes_con_lesion": 194,
+      "area_conservada_%": 99.9,
+      "imagenes_donde_desaparece": 0
+    },
+    {
+      "lesion": 3,
+      "imagenes_con_lesion": 112,
+      "area_conservada_%": 99.9,
+      "imagenes_donde_desaparece": 1
+    },
+    {
+      "lesion": 4,
+      "imagenes_con_lesion": 119,
+      "area_conservada_%": 100.1,
+      "imagenes_donde_desaparece": 0
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version_plan": "1.2",
+  "fecha_registro": "2026-12-13",
+  "redes": {
+    "mobilenetv4_small": "mobilenetv4_conv_small.e2400_r224_in1k",
+    "inceptionnext_tiny": "inception_next_tiny.sail_in1k",
+    "resnet50": "resnet50.tv_in1k"
+  },
+  "semillas": [
+    42,
+    43,
+    44
+  ],
+  "particiones": "las de la v2 (StratifiedGroupKFold, semilla 42)",
+  "tamano": 512,
+  "grado_referible": 2,
+  "margenes_no_inferioridad": {
+    "qwk": 0.025,
+    "sensibilidad_referible_pp": 5.0
+  },
+  "bootstrap": {
+    "remuestreos": 2000,
+    "semilla": 42,
+    "intervalo": "percentil 95%"
+  },
+  "explicacion": {
+    "metodos": [
+      "gradcam",
+      "gradcampp",
+      "smoothgrad"
+    ],
+    "smoothgrad": {
+      "copias": 25,
+      "sigma_fraccion_rango": 0.15,
+      "mapa": "abs del gradiente promedio, suma de canales"
+    },
+    "region_top": 0.1,
+    "aopc": {
+      "pasos": 50,
+      "fraccion_por_paso": 0.02,
+      "relleno": "negro antes de normalizar"
+    },
+    "aopc_modelos": "15",
+    "aopc_decision": {
+      "limite_horas": "sin límite",
+      "horas_estimadas_aopc_15": 5.57,
+      "horas_estimadas_aopc_semilla42": 3.79,
+      "regla": "los 15 por red si las horas estimadas caben en el límite; si no, solo semilla 42"
+    },
+    "capas_gradcam": {
+      "mobilenetv4_small": "blocks[-1]",
+      "inceptionnext_tiny": "stages[-1]",
+      "resnet50": "layer4"
+    }
+  },
+  "fiabilidad": {
+    "lado_spearman": 64,
+    "umbral_mediana": 0.5,
+    "modelo": "fold 1, semilla 42"
+  },
+  "pruebas_explicacion": "Wilcoxon pareada bilateral por imagen, corrección de Holm por métrica",
+  "entrenamiento": {
+    "construccion": "timm.create_model(nombre, pretrained=True, num_classes=5); drop_rate y drop_path_rate por defecto",
+    "inicializacion_capa_final": "nn.Linear.reset_parameters() de PyTorch (por defecto), igual en las tres redes",
+    "normalizacion": "model.pretrained_cfg (mean, std)",
+    "optimizador": "Adam",
+    "tasa": 0.0001,
+    "weight_decay": 1e-05,
+    "reduce_lr": {
+      "metrica": "QWK de validación",
+      "factor": 0.5,
+      "epocas_sin_mejora": 3,
+      "patience_pytorch": 2
+    },
+    "parada_temprana_epocas": 5,
+    "epocas_max": 50,
+    "lote": 16,
+    "acumulacion": 2,
+    "perdida": "entropía cruzada con pesos de clase de pesos_clase.csv (v2)",
+    "aumento": "volteo h y v p=0.5, rotación U(0,360) bilineal, relleno negro (en GPU)",
+    "precision": "mixta float16",
+    "modelo_guardado": "mayor QWK de validación",
+    "semilla_cambia": "inicialización de la capa final, orden de los lotes y aumento de datos",
+    "etiquetas_permutadas": {
+      "corrida": "partición 1, semilla 42, una por red",
+      "permutacion": "todas las etiquetas de entrenamiento (semilla 42); validación y prueba sin tocar, solo para registrar métricas",
+      "epocas": "fijas: epocas_entrenadas del modelo original (partición 1, semilla 42); sin selección por validación ni parada temprana",
+      "tasa": "secuencia tasa_aprendizaje del historial.csv del original, época por época (sin ReduceLROnPlateau)",
+      "modelo_guardado": "la última época",
+      "criterio_validez": "QWK de prueba <= 0.2; si no, detenerse y consultar"
+    }
+  },
+  "timm": "1.0.32",
+  "conteos_aceptados_al_redondear": true
+}

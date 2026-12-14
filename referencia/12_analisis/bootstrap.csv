@@ -1,0 +1,37 @@
+comparacion,tipo,decodificacion,principal,metrica,diferencia,ic_inferior,ic_superior
+MobileNetV4 − InceptionNeXt,entre redes,argmax,True,qwk,-0.030932908230197047,-0.03795328974934642,-0.02361664351855262
+MobileNetV4 − InceptionNeXt,entre redes,argmax,True,sensibilidad_referible_pp,-4.691358024691358,-5.962215658560738,-3.3696603641456573
+MobileNetV4 − InceptionNeXt,entre redes,argmax,True,especificidad_referible_pp,0.6600660066006631,0.1721439749608796,1.1939857790159822
+MobileNetV4 − InceptionNeXt,entre redes,argmax,True,errores_2_o_mas_pp,1.7286084701815037,1.2676462114664362,2.208777489676366
+MobileNetV4 − ResNet-50,entre redes,argmax,False,qwk,-0.023287646165996507,-0.03066912510519502,-0.016144738537141913
+MobileNetV4 − ResNet-50,entre redes,argmax,False,sensibilidad_referible_pp,-2.3703703703703667,-3.621147148689517,-1.0620275180767227
+MobileNetV4 − ResNet-50,entre redes,argmax,False,especificidad_referible_pp,-0.4400440044004436,-0.969249858232294,0.08052722033222985
+MobileNetV4 − ResNet-50,entre redes,argmax,False,errores_2_o_mas_pp,1.306059733026025,0.8640641505810042,1.786228752520887
+InceptionNeXt − ResNet-50,entre redes,argmax,False,qwk,0.007645262064200538,0.0013252437895224837,0.013896285131958702
+InceptionNeXt − ResNet-50,entre redes,argmax,False,sensibilidad_referible_pp,2.320987654320992,1.2428233217737228,3.466470735995982
+InceptionNeXt − ResNet-50,entre redes,argmax,False,especificidad_referible_pp,-1.1001100110011066,-1.6333211073737384,-0.6134105650447818
+InceptionNeXt − ResNet-50,entre redes,argmax,False,errores_2_o_mas_pp,-0.4225487371554785,-0.7970805723614713,-0.02881014116969194
+MobileNetV4 − InceptionNeXt,entre redes,ordinal,False,qwk,-0.020936798597717576,-0.026470260177518717,-0.01550372788791984
+MobileNetV4 − InceptionNeXt,entre redes,ordinal,False,sensibilidad_referible_pp,-0.9135802469135825,-1.9314224058378358,0.024877483838295203
+MobileNetV4 − InceptionNeXt,entre redes,ordinal,False,especificidad_referible_pp,-0.20430614490020105,-0.7476940786142795,0.33209993674889415
+MobileNetV4 − InceptionNeXt,entre redes,ordinal,False,errores_2_o_mas_pp,0.7874771919715737,0.4129453567655815,1.1716124075674637
+MobileNetV4 − ResNet-50,entre redes,ordinal,False,qwk,-0.018288648532299983,-0.023874392787711012,-0.013002633724375568
+MobileNetV4 − ResNet-50,entre redes,ordinal,False,sensibilidad_referible_pp,-1.3827160493827222,-2.3774947156934862,-0.451416541963629
+MobileNetV4 − ResNet-50,entre redes,ordinal,False,especificidad_referible_pp,-0.37718057520037956,-0.8997174626075362,0.15832354929376746
+MobileNetV4 − ResNet-50,entre redes,ordinal,False,errores_2_o_mas_pp,0.5089791606645538,0.14405070584845894,0.8835109958705464
+InceptionNeXt − ResNet-50,entre redes,ordinal,False,qwk,0.0026481500654175947,-0.002641757831777659,0.0077563386959812195
+InceptionNeXt − ResNet-50,entre redes,ordinal,False,sensibilidad_referible_pp,-0.46913580246913966,-1.318735419239742,0.38962882396624554
+InceptionNeXt − ResNet-50,entre redes,ordinal,False,especificidad_referible_pp,-0.1728744303001785,-0.6444826948720774,0.3041456609962944
+InceptionNeXt − ResNet-50,entre redes,ordinal,False,errores_2_o_mas_pp,-0.27849803130701983,-0.6338231057332181,0.08643042350907508
+MobileNetV4: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,qwk,0.019016684689844115,0.013665849937033169,0.02453071233219537
+MobileNetV4: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,sensibilidad_referible_pp,8.07407407407407,6.998269871930727,9.13518992625883
+MobileNetV4: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,especificidad_referible_pp,-3.2217507465032234,-3.827036840947653,-2.670950514487183
+MobileNetV4: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,errores_2_o_mas_pp,-1.815038893690579,-2.2183808700662637,-1.411696917314895
+InceptionNeXt: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,qwk,0.009020575057364644,0.005313551085872315,0.01266544831764954
+InceptionNeXt: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,sensibilidad_referible_pp,4.296296296296295,3.519495576316264,5.052810534752478
+InceptionNeXt: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,especificidad_referible_pp,-2.357378595002359,-2.847288602319978,-1.879914545265414
+InceptionNeXt: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,errores_2_o_mas_pp,-0.8739076154806492,-1.1428022663977722,-0.6242197253433207
+ResNet-50: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,qwk,0.014017687056147587,0.009997562601265376,0.018105678762107946
+ResNet-50: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,sensibilidad_referible_pp,7.086419753086427,6.100051046452269,8.093824563078158
+ResNet-50: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,especificidad_referible_pp,-3.2846141757032874,-3.881896431401377,-2.7146097603946386
+ResNet-50: ordinal − argmax,ordinal frente a argmax,ordinal − argmax,False,errores_2_o_mas_pp,-1.017958321329108,-1.3252664938058196,-0.7298569096321906

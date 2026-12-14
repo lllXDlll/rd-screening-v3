@@ -1,0 +1,15 @@
+\begin{tabular}{llccccc}
+\hline
+Red & Método & Pesos & Etiquetas & Pesos (retina) & Etiquetas (retina) & Fiable \\
+\hline
+MobileNetV4-Conv-Small & Grad-CAM & 0{,}0000 & 0{,}1237 & 0{,}0000 & 0{,}0283 & sí \\
+MobileNetV4-Conv-Small & Grad-CAM++ & 0{,}2996 & 0{,}5194 & 0{,}0332 & 0{,}4087 & no \\
+MobileNetV4-Conv-Small & SmoothGrad & $-$0{,}2363 & 0{,}2073 & $-$0{,}2241 & 0{,}1458 & sí \\
+InceptionNeXt-Tiny & Grad-CAM & 0{,}0501 & $-$0{,}0016 & 0{,}0489 & $-$0{,}0177 & sí \\
+InceptionNeXt-Tiny & Grad-CAM++ & 0{,}0239 & 0{,}0860 & 0{,}0006 & 0{,}0103 & sí \\
+InceptionNeXt-Tiny & SmoothGrad & $-$0{,}0035 & 0{,}6340 & $-$0{,}0071 & 0{,}3313 & no \\
+ResNet-50 & Grad-CAM & $-$0{,}4364 & $-$0{,}0273 & $-$0{,}2214 & $-$0{,}0754 & sí \\
+ResNet-50 & Grad-CAM++ & $-$0{,}5190 & 0{,}3023 & $-$0{,}1823 & 0{,}1547 & sí \\
+ResNet-50 & SmoothGrad & 0{,}0462 & 0{,}1808 & 0{,}0308 & 0{,}1272 & sí \\
+\hline
+\end{tabular}

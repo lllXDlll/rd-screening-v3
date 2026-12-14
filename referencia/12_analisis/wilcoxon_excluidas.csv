@@ -1,0 +1,13 @@
+metrica,comparacion,metodo,motivo
+dice,MobileNetV4 − InceptionNeXt,gradcampp,método no fiable en alguna de las dos redes
+dice,MobileNetV4 − InceptionNeXt,smoothgrad,método no fiable en alguna de las dos redes
+dice,MobileNetV4 − ResNet-50,gradcampp,método no fiable en alguna de las dos redes
+dice,InceptionNeXt − ResNet-50,smoothgrad,método no fiable en alguna de las dos redes
+exhaustividad,MobileNetV4 − InceptionNeXt,gradcampp,método no fiable en alguna de las dos redes
+exhaustividad,MobileNetV4 − InceptionNeXt,smoothgrad,método no fiable en alguna de las dos redes
+exhaustividad,MobileNetV4 − ResNet-50,gradcampp,método no fiable en alguna de las dos redes
+exhaustividad,InceptionNeXt − ResNet-50,smoothgrad,método no fiable en alguna de las dos redes
+aopc,MobileNetV4 − InceptionNeXt,gradcampp,método no fiable en alguna de las dos redes
+aopc,MobileNetV4 − InceptionNeXt,smoothgrad,método no fiable en alguna de las dos redes
+aopc,MobileNetV4 − ResNet-50,gradcampp,método no fiable en alguna de las dos redes
+aopc,InceptionNeXt − ResNet-50,smoothgrad,método no fiable en alguna de las dos redes

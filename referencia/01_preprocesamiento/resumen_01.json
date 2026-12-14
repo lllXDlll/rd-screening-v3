@@ -1,0 +1,38 @@
+{
+  "equipo": "PC Windows 11",
+  "imagenes_originales": 3662,
+  "imagenes_ampliadas": 2,
+  "imagenes_sin_retina_detectada": 0,
+  "umbral_hamming": 0,
+  "nota_revision_umbral": "Decisión tomada en la revisión visual: a distancia 0 todos los pares eran la misma retina; a distancia 2 solo uno. Se fijó el umbral en 0 y se añadieron a mano 3 pares confirmados con el detector de diferencia de píxeles.",
+  "pares_manuales": [
+    [
+      "57a5f1015504",
+      "99e8bf998285"
+    ],
+    [
+      "8b568d47a1fd",
+      "98e44127872f"
+    ],
+    [
+      "caec68f11c86",
+      "ce8d2efd9d4f"
+    ]
+  ],
+  "grupos_de_duplicados": 144,
+  "imagenes_en_grupos_de_duplicados": 298,
+  "grupos_contradictorios": 37,
+  "politica_contradictorias": "eliminar",
+  "politica_copias": "una imagen por grupo (la de mayor resolución original)",
+  "imagenes_eliminadas_contradictorias": 79,
+  "copias_eliminadas": 112,
+  "imagenes_eliminadas": 191,
+  "imagenes_finales": 3471,
+  "distribucion_final": {
+    "Sin RD": 1783,
+    "Leve": 338,
+    "Moderada": 919,
+    "Severa": 168,
+    "Proliferativa": 263
+  }
+}

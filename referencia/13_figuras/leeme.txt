@@ -1,0 +1,101 @@
+Figuras del artículo v3 (IEEE, dos columnas) — notebook 13_figuras_articulo.ipynb
+Generado: 2026-12-14 12:02 | plan 1.2 (SHA-256 6bfb78fe4516e80a7a58ef8ed27aea8f6e04f302e508a906ae5713f9fa5de1b9)
+Fuente Times New Roman (mathtext stix), texto 8 pt (mínimo 7 pt), PDF vectorial (fonttype 42) y PNG a 600 dpi.
+Página: ancho de texto 7.25 in, ancho de columna 3.5 in. Sin bbox_inches='tight': el tamaño es el figsize.
+
+ARCHIVOS
+  matriz_mobilenetv4_small_argmax.pdf  2.50 × 2.10 in  (35 KB)
+  matriz_mobilenetv4_small_argmax.png  2.50 × 2.10 in, 1500 × 1260 px  (131 KB)
+  matriz_mobilenetv4_small_ordinal.pdf  2.50 × 2.10 in  (37 KB)
+  matriz_mobilenetv4_small_ordinal.png  2.50 × 2.10 in, 1500 × 1260 px  (135 KB)
+  matriz_inceptionnext_tiny_argmax.pdf  2.20 × 2.10 in  (37 KB)
+  matriz_inceptionnext_tiny_argmax.png  2.20 × 2.10 in, 1320 × 1260 px  (97 KB)
+  matriz_inceptionnext_tiny_ordinal.pdf  2.20 × 2.10 in  (32 KB)
+  matriz_inceptionnext_tiny_ordinal.png  2.20 × 2.10 in, 1320 × 1260 px  (99 KB)
+  matriz_resnet50_argmax.pdf  2.20 × 2.10 in  (37 KB)
+  matriz_resnet50_argmax.png  2.20 × 2.10 in, 1320 × 1260 px  (101 KB)
+  matriz_resnet50_ordinal.pdf  2.20 × 2.10 in  (36 KB)
+  matriz_resnet50_ordinal.png  2.20 × 2.10 in, 1320 × 1260 px  (97 KB)
+  mapas_gradcam.pdf  7.25 × 3.70 in  (4,848 KB)
+  mapas_gradcam.png  7.25 × 3.70 in, 4350 × 2220 px  (5,353 KB)
+  mapas_gradcam_mejores.pdf  7.25 × 3.70 in  (5,083 KB)
+  mapas_gradcam_mejores.png  7.25 × 3.70 in, 4350 × 2220 px  (5,567 KB)
+  mapas_gradcam_mejor_por_red.pdf  7.25 × 5.40 in  (7,969 KB)
+  mapas_gradcam_mejor_por_red.png  7.25 × 5.40 in, 4350 × 3240 px  (8,681 KB)
+  qwk_vs_gmacs.pdf  3.50 × 2.60 in  (37 KB)
+  qwk_vs_gmacs.png  3.50 × 2.60 in, 2100 × 1560 px  (132 KB)
+
+FIGURA A — matrices de confusión (% por grado real; 3 semillas sumadas, 10413 predicciones por matriz)
+Filas: grado real; columnas: grado predicho (Sin RD, Leve, Moderada, Severa, Prolif.). Blues 0–100, texto blanco > 60.
+  MobileNetV4-Conv-Small · argmax
+    Sin RD      98.1    1.5    0.3    0.1    0.1
+    Leve         7.3   67.3   21.0    1.4    3.1
+    Moderada     1.8   17.1   63.4   11.0    6.7
+    Severa       0.4    4.0   27.6   49.8   18.3
+    Prolif.      0.5    8.2   20.3   19.0   52.0
+  MobileNetV4-Conv-Small · ordinal
+    Sin RD      96.8    2.5    0.6    0.0    0.0
+    Leve         6.8   48.7   40.2    3.6    0.6
+    Moderada     1.1    8.1   65.2   23.8    1.7
+    Severa       0.2    1.2   24.8   61.3   12.5
+    Prolif.      0.5    2.7   22.3   37.8   36.8
+  InceptionNeXt-Tiny · argmax
+    Sin RD      98.8    0.9    0.2    0.0    0.0
+    Leve         4.5   64.8   27.5    1.2    2.0
+    Moderada     0.5   13.1   66.3   15.4    4.6
+    Severa       0.0    1.6   22.4   59.1   16.9
+    Prolif.      0.4    4.4   17.7   18.4   59.1
+  InceptionNeXt-Tiny · ordinal
+    Sin RD      98.2    1.5    0.2    0.0    0.0
+    Leve         4.5   50.2   42.1    2.0    1.2
+    Moderada     0.4    7.9   73.3   16.7    1.7
+    Severa       0.0    0.4   28.6   54.6   16.5
+    Prolif.      0.1    2.2   20.0   25.0   52.7
+  ResNet-50 · argmax
+    Sin RD      98.4    1.4    0.2    0.1    0.0
+    Leve         4.0   72.3   20.9    1.0    1.8
+    Moderada     0.9   15.9   64.3   14.1    4.9
+    Severa       0.2    1.6   27.0   56.7   14.5
+    Prolif.      0.1    5.6   20.5   18.6   55.1
+  ResNet-50 · ordinal
+    Sin RD      97.9    1.9    0.3    0.0    0.0
+    Leve         3.7   52.3   41.9    1.3    0.8
+    Moderada     0.5    7.2   74.2   16.4    1.7
+    Severa       0.0    0.2   33.3   52.8   13.7
+    Prolif.      0.0    2.2   24.7   22.6   50.6
+  Comprobación: diagonal argmax = sensibilidad por grado del artículo (1 decimal) en las tres redes: OK.
+
+FIGURA B — mapas_gradcam (Grad-CAM, argmax, partición 1, semilla 42)
+  Regla de elección (automática): puntuación = Dice de Grad-CAM con argmax promediado entre las tres redes
+  (metricas_por_imagen.csv; cada valor ya es la media de los 15 modelos de la red), sobre las 310 imágenes con lesiones.
+  Se elige la imagen más cercana a la mediana (fila 1) y la más cercana al percentil 75 (fila 2; percentil lineal).
+  Empates: id menor.
+  Mediana = 0.0028; percentil 75 = 0.0133.
+  mediana: TJDR_train_402 — Dice medio 0.0028 (MobileNetV4-Conv-Small 0.0032, InceptionNeXt-Tiny 0.0016, ResNet-50 0.0035)
+  percentil 75: TJDR_test_064 — Dice medio 0.0133 (MobileNetV4-Conv-Small 0.0015, InceptionNeXt-Tiny 0.0124, ResNet-50 0.0259)
+  Mapa: 128 × 128 (notebook 10) ampliado a 512 (bilineal), normalizado (m − mín)/(máx − mín), jet, alfa 0.45,
+  sin pintar fuera de la retina (gris > 10). Contorno de lesiones anotadas: blanco, 0.6 pt.
+
+FIGURAS B2 y B3 — mejores mapas de Grad-CAM (argmax, partición 1, semilla 42)
+  Puntuación: Dice de Grad-CAM del propio modelo dibujado (por_modelo\{red}\s42_f1_argmax.csv), 310 imágenes con lesiones.
+  mapas_gradcam_mejores: las 2 con mayor Dice medio entre las tres redes. Empates: id menor.
+  mapas_gradcam_mejor_por_red: una fila por red con la imagen de mayor Dice de esa red
+  que no esté ya en una fila anterior (orden: MobileNetV4, InceptionNeXt, ResNet-50).
+  Son el mejor caso, no el típico (la figura B es la representativa).
+  mejores: TJDR_train_217 — Dice medio 0.2751 (MobileNetV4-Conv-Small 0.2398, InceptionNeXt-Tiny 0.2802, ResNet-50 0.3054)
+  mejores: TJDR_train_440 — Dice medio 0.2732 (MobileNetV4-Conv-Small 0.3244, InceptionNeXt-Tiny 0.2558, ResNet-50 0.2395)
+  mejor de MobileNetV4-Conv-Small: TJDR_train_428 (puesto 1 de esa red) — Dice MobileNetV4-Conv-Small 0.4744, InceptionNeXt-Tiny 0.0005, ResNet-50 0.0693
+  mejor de InceptionNeXt-Tiny: TJDR_train_217 (puesto 1 de esa red) — Dice MobileNetV4-Conv-Small 0.2398, InceptionNeXt-Tiny 0.2802, ResNet-50 0.3054
+  mejor de ResNet-50: TJDR_train_440 (puesto 2 de esa red) — Dice MobileNetV4-Conv-Small 0.3244, InceptionNeXt-Tiny 0.2558, ResNet-50 0.2395
+
+FIGURA C — qwk_vs_gmacs (media ± DE entre 3 semillas del QWK global sobre 3471 imágenes)
+  MobileNetV4-Conv-Small   argmax   GMACs   0.96  QWK 0.8734 ± 0.0030  (semillas 42/43/44: 0.8751, 0.8752, 0.8699)
+  MobileNetV4-Conv-Small   ordinal  GMACs   0.96  QWK 0.8924 ± 0.0019  (semillas 42/43/44: 0.8941, 0.8928, 0.8904)
+  InceptionNeXt-Tiny       argmax   GMACs  21.86  QWK 0.9043 ± 0.0056  (semillas 42/43/44: 0.9095, 0.8984, 0.9051)
+  InceptionNeXt-Tiny       ordinal  GMACs  21.86  QWK 0.9134 ± 0.0039  (semillas 42/43/44: 0.9172, 0.9095, 0.9134)
+  ResNet-50                argmax   GMACs  21.35  QWK 0.8967 ± 0.0050  (semillas 42/43/44: 0.9003, 0.8988, 0.8910)
+  ResNet-50                ordinal  GMACs  21.35  QWK 0.9107 ± 0.0016  (semillas 42/43/44: 0.9097, 0.9126, 0.9098)
+  Comprobación: QWK (4 decimales) y GMACs (2 decimales) iguales a los del artículo: OK.
+  Nota: InceptionNeXt (21.86) y ResNet-50 (21.35) quedan casi en la misma x; no se desplazó ningún punto.
+
+Todas las comprobaciones pasaron (si alguna fallaba, el notebook se habría detenido sin escribir este archivo).

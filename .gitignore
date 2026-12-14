@@ -1,0 +1,22 @@
+# Credenciales
+kaggle.json
+.kaggle/
+
+# Datos (no se redistribuyen: se descargan de Kaggle con los notebooks 01 y 02)
+crudo/
+trabajo/
+datos/
+
+# Salidas que generan los notebooks
+resultados/
+modelos_v3/
+checkpoints_v3/
+resultados_v3/*
+!resultados_v3/plan_v3.json
+!resultados_v3/plan_v3.sha256
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
