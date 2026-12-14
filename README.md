@@ -96,3 +96,7 @@ Se hicieron solo para que funcionen fuera del equipo original:
 - En `referencia/09_costo/costo.json` se reemplazó el nombre de usuario de Windows por `<usuario>` en la lista de procesos de la GPU.
 
 La documentación (`docs/`) y el texto de los notebooks todavía mencionan `C:\RD_Screening`, la carpeta original.
+
+## Licencia
+
+El código y los notebooks se publican bajo la licencia MIT (ver `LICENSE`). La licencia no cubre los datos: APTOS 2019 y TJDR no están en el repositorio y se rigen por sus propias condiciones (ver *De dónde salen los datos*). Los modelos de `modelos/` se entrenaron con APTOS 2019, así que quien los use debe respetar también las reglas de esa competición. No están validados para uso clínico.
